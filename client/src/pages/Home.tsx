@@ -1368,6 +1368,10 @@ export default function Home() {
     }
   }, [referrals]);
 
+  useEffect(() => {
+    document.title = "ReferralLoop — Closure desk";
+  }, []);
+
   const activeReferral = referrals.find(referral => referral.id === activeIntakeId) ?? null;
 
   const updateReferral = (id: string, updater: (referral: Referral) => Referral) => {

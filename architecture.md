@@ -3,6 +3,8 @@
 ## Product
 ReferralLoop is a judge-ready referral coordination demo for public-hospital workflows. It turns a messy referral into structured data, flags urgency and missing information, books a specialist slot, sends a local-language patient message, escalates non-arrival, and shows whether the referral actually closed.
 
+The repository ships two surfaces in one React app: a public landing website at `/` and the working operations app at `/app`. A PWA manifest makes the app installable.
+
 ## Stack
 - React 19 + Vite + TypeScript
 - Tailwind CSS 4 + a small set of custom CSS tokens

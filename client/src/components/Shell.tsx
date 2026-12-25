@@ -47,7 +47,15 @@ const VIEW_COPY: Record<View, { title: string; subtitle: string }> = {
   },
 };
 
-export function Logo({ compact = false }: { compact?: boolean }) {
+export function Logo({
+  compact = false,
+  tone = "light",
+}: {
+  compact?: boolean;
+  tone?: "light" | "dark";
+}) {
+  const mainColor = tone === "light" ? "text-[#f7f3eb]" : "text-[#18302f]";
+  const subColor = tone === "light" ? "text-[#a8c4be]" : "text-[#7a8985]";
   return (
     <div className="flex items-center gap-3">
       <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#e7a58f] bg-[#d97757]">
@@ -73,10 +81,10 @@ export function Logo({ compact = false }: { compact?: boolean }) {
       </div>
       {!compact && (
         <div className="leading-none">
-          <div className="font-display text-[21px] font-semibold tracking-[-0.02em] text-[#f7f3eb]">
+          <div className={cn("font-display text-[21px] font-semibold tracking-[-0.02em]", mainColor)}>
             ReferralLoop
           </div>
-          <div className="mt-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#a8c4be]">
+          <div className={cn("mt-1 text-[10px] font-semibold uppercase tracking-[0.18em]", subColor)}>
             Care coordination
           </div>
         </div>

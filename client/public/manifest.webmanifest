@@ -1,0 +1,17 @@
+{
+  "name": "ReferralLoop",
+  "short_name": "ReferralLoop",
+  "description": "A closed-loop referral agent for public hospitals.",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#0f3d3e",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
